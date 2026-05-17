@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+}
+
+.header {
+  background: white;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1877f2;
+}
+
+.search-box {
+  width: 300px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #f0f2f5;
+}
+
+.header-links span {
+  font-size: 14px;
+  margin-left: 20px;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.main-layout {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.sidebar,
+.right-sidebar {
+  width: 220px;
+}
+
+.menu-item,
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-item:hover,
+.contact:hover {
+  background: #e4e6eb;
+}
+
+.feed {
+  flex: 1;
+}
+
+.create-post {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-post img,
+.post-header img,
+.contact img,
+.story-card img {
+  border-radius: 50%;
+}
+
+.create-post img {
+  width: 40px;
+  height: 40px;
+}
+
+.create-post input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #f0f2f5;
+}
+
+.stories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.story-card {
+  width: 120px;
+  height: 200px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+  overflow: hidden;
+}
+
+.story-card img {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #1877f2;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.story-card p {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-weight: bold;
+}
+
+.post-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.post-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.post-header img {
+  width: 45px;
+  height: 45px;
+}
+
+.post-header h4 {
+  margin-bottom: 3px;
+}
+
+.post-header p {
+  font-size: 12px;
+  color: gray;
+}
+
+.post-text {
+  margin: 15px 0;
+}
+
+.post-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.right-sidebar h3 {
+  margin-bottom: 15px;
+}
